@@ -768,7 +768,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 12.4,
+   "owned": 12.5,
    "prior": false,
    "benched": false,
    "comp": {
@@ -1983,7 +1983,7 @@
     "p_start": 0.97,
     "xp_gw1": 5.15,
     "xp_h": 29.5,
-    "owned": 12.4,
+    "owned": 12.5,
     "prior": false,
     "benched": false,
     "value": 5.47
@@ -2261,7 +2261,7 @@
     "p_start": 0.97,
     "xp_gw1": 3.69,
     "xp_h": 25.6,
-    "owned": 42.6,
+    "owned": 42.5,
     "prior": false,
     "benched": false,
     "value": 3.19
@@ -2309,7 +2309,7 @@
     "p_start": 0.96,
     "xp_gw1": 3.41,
     "xp_h": 23.5,
-    "owned": 17.6,
+    "owned": 17.5,
     "prior": false,
     "benched": false,
     "value": 2.48
@@ -2673,15 +2673,15 @@
     "pos": "DEF",
     "opp": "EVE",
     "home": true,
-    "owned": 12.4,
-    "eo": 19.8,
+    "owned": 12.5,
+    "eo": 20.0,
     "xp": 5.39,
     "p_haul": 0.078,
     "p_blank": 0.03,
     "p_double_digit": 0.078,
     "ceiling": 13,
-    "swing_up": 8.64,
-    "swing_down": -2.14
+    "swing_up": 8.62,
+    "swing_down": -2.16
    },
    {
     "id": 68,
@@ -2856,7 +2856,7 @@
   "xp_gw1": 54.5,
   "xp_h": 375.46,
   "source": "official FPL API",
-  "fetched_at": "2026-12-10T23:38:04+00:00",
+  "fetched_at": "2026-12-11T02:07:08+00:00",
   "deadline": "2026-12-12T13:30:00Z",
   "orphaned": false,
   "squad_from_gw": 14,
