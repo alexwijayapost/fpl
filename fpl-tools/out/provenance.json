@@ -1,24 +1,24 @@
 {
- "fetched_at": "2026-12-12T01:58:20+00:00",
+ "fetched_at": "2026-12-12T22:48:19+00:00",
  "source": "official FPL API",
  "events": [
   {
-   "id": 15,
-   "name": "Gameweek 15",
-   "deadline_time": "2026-12-12T13:30:00Z",
+   "id": 16,
+   "name": "Gameweek 16",
+   "deadline_time": "2026-12-19T11:00:00Z",
    "release_time": null,
    "average_entry_score": 0,
    "finished": false,
    "data_checked": false,
    "highest_scoring_entry": null,
-   "deadline_time_epoch": 1797082200,
+   "deadline_time_epoch": 1797678000,
    "deadline_time_game_offset": 0,
    "highest_score": null,
    "is_previous": false,
    "is_current": false,
    "is_next": true,
-   "cup_leagues_created": true,
-   "h2h_ko_matches_created": true,
+   "cup_leagues_created": false,
+   "h2h_ko_matches_created": false,
    "can_enter": true,
    "can_manage": true,
    "released": true,
@@ -39,18 +39,18 @@
    "most_vice_captained": null
   }
  ],
- "gw_next": 15,
- "gw_current": 14,
- "deadline": "2026-12-12T13:30:00Z",
- "gw": 15,
+ "gw_next": 16,
+ "gw_current": 15,
+ "deadline": "2026-12-19T11:00:00Z",
+ "gw": 16,
  "horizon": [
-  15,
   16,
   17,
   18,
   19,
-  20
+  20,
+  21
  ],
  "orphaned": false,
- "squad_from_gw": 14
+ "squad_from_gw": 15
 }
