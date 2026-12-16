@@ -75,7 +75,7 @@
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 18.7,
+   "owned": 18.6,
    "prior": false,
    "benched": false,
    "comp": {
@@ -138,7 +138,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 11.0,
+   "owned": 11.2,
    "prior": false,
    "benched": false,
    "comp": {
@@ -201,7 +201,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 36.9,
+   "owned": 37.0,
    "prior": false,
    "benched": false,
    "comp": {
@@ -327,7 +327,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 53.4,
+   "owned": 53.5,
    "prior": false,
    "benched": false,
    "comp": {
@@ -390,7 +390,7 @@
    "start": true,
    "captain": false,
    "vice": true,
-   "owned": 48.6,
+   "owned": 48.7,
    "prior": false,
    "benched": false,
    "comp": {
@@ -516,7 +516,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 26.8,
+   "owned": 26.9,
    "prior": false,
    "benched": false,
    "comp": {
@@ -705,7 +705,7 @@
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 24.2,
+   "owned": 24.1,
    "prior": false,
    "benched": false,
    "comp": {
@@ -1789,7 +1789,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.72,
     "xp_h": 27.1,
-    "owned": 10.5,
+    "owned": 10.6,
     "prior": false,
     "benched": false,
     "value": 5.21
@@ -1801,7 +1801,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.18,
     "xp_h": 25.0,
-    "owned": 42.6,
+    "owned": 42.5,
     "prior": false,
     "benched": false,
     "value": 4.03
@@ -1959,7 +1959,7 @@
     "p_start": 0.97,
     "xp_gw1": 5.06,
     "xp_h": 30.2,
-    "owned": 29.6,
+    "owned": 29.7,
     "prior": false,
     "benched": false,
     "value": 3.64
@@ -1971,7 +1971,7 @@
     "p_start": 0.95,
     "xp_gw1": 5.53,
     "xp_h": 29.9,
-    "owned": 11.0,
+    "owned": 11.2,
     "prior": false,
     "benched": false,
     "value": 5.07
@@ -1983,7 +1983,7 @@
     "p_start": 0.94,
     "xp_gw1": 5.7,
     "xp_h": 29.5,
-    "owned": 53.4,
+    "owned": 53.5,
     "prior": false,
     "benched": false,
     "value": 5.18
@@ -1995,7 +1995,7 @@
     "p_start": 0.97,
     "xp_gw1": 5.4,
     "xp_h": 29.4,
-    "owned": 13.7,
+    "owned": 13.8,
     "prior": false,
     "benched": false,
     "value": 5.34
@@ -2019,7 +2019,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.76,
     "xp_h": 26.8,
-    "owned": 13.1,
+    "owned": 13.3,
     "prior": false,
     "benched": false,
     "value": 4.95
@@ -2067,7 +2067,7 @@
     "p_start": 0.92,
     "xp_gw1": 4.23,
     "xp_h": 23.2,
-    "owned": 11.8,
+    "owned": 11.9,
     "prior": false,
     "benched": false,
     "value": 4.74
@@ -2141,7 +2141,7 @@
     "p_start": 0.92,
     "xp_gw1": 5.85,
     "xp_h": 33.1,
-    "owned": 36.9,
+    "owned": 37.0,
     "prior": false,
     "benched": false,
     "value": 4.79
@@ -2165,7 +2165,7 @@
     "p_start": 0.94,
     "xp_gw1": 5.89,
     "xp_h": 31.2,
-    "owned": 48.6,
+    "owned": 48.7,
     "prior": false,
     "benched": false,
     "value": 4.95
@@ -2189,7 +2189,7 @@
     "p_start": 0.93,
     "xp_gw1": 5.3,
     "xp_h": 30.5,
-    "owned": 16.2,
+    "owned": 16.4,
     "prior": false,
     "benched": false,
     "value": 4.62
@@ -2201,7 +2201,7 @@
     "p_start": 0.94,
     "xp_gw1": 3.94,
     "xp_h": 29.6,
-    "owned": 20.8,
+    "owned": 20.7,
     "prior": false,
     "benched": false,
     "value": 2.53
@@ -2225,7 +2225,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.7,
     "xp_h": 27.1,
-    "owned": 41.1,
+    "owned": 41.2,
     "prior": false,
     "benched": false,
     "value": 3.39
@@ -2237,7 +2237,7 @@
     "p_start": 0.94,
     "xp_gw1": 4.31,
     "xp_h": 27.1,
-    "owned": 24.2,
+    "owned": 24.1,
     "prior": false,
     "benched": false,
     "value": 4.17
@@ -2261,7 +2261,7 @@
     "p_start": 0.94,
     "xp_gw1": 4.64,
     "xp_h": 26.5,
-    "owned": 3.3,
+    "owned": 3.4,
     "prior": false,
     "benched": false,
     "value": 4.73
@@ -2273,7 +2273,7 @@
     "p_start": 0.82,
     "xp_gw1": 4.3,
     "xp_h": 26.0,
-    "owned": 17.6,
+    "owned": 17.5,
     "prior": false,
     "benched": false,
     "value": 3.77
@@ -2347,7 +2347,7 @@
     "p_start": 0.85,
     "xp_gw1": 4.83,
     "xp_h": 29.5,
-    "owned": 26.6,
+    "owned": 26.5,
     "prior": false,
     "benched": false,
     "value": 3.17
@@ -2359,7 +2359,7 @@
     "p_start": 0.97,
     "xp_gw1": 5.01,
     "xp_h": 28.7,
-    "owned": 31.3,
+    "owned": 31.4,
     "prior": false,
     "benched": false,
     "value": 4.28
@@ -2383,7 +2383,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.91,
     "xp_h": 28.2,
-    "owned": 26.8,
+    "owned": 26.9,
     "prior": false,
     "benched": false,
     "value": 4.4
@@ -2521,7 +2521,7 @@
    "team": "BRE",
    "price": 5.6,
    "xp_h": 26.5,
-   "owned": 3.3
+   "owned": 3.4
   },
   {
    "name": "Jacquet",
@@ -2605,15 +2605,15 @@
     "pos": "DEF",
     "opp": "IPS",
     "home": true,
-    "owned": 53.4,
-    "eo": 85.4,
+    "owned": 53.5,
+    "eo": 85.6,
     "xp": 6.72,
     "p_haul": 0.206,
     "p_blank": 0.063,
     "p_double_digit": 0.206,
     "ceiling": 15,
-    "swing_up": 1.96,
-    "swing_down": -11.48
+    "swing_up": 1.94,
+    "swing_down": -11.5
    },
    {
     "id": 411,
@@ -2656,15 +2656,15 @@
     "pos": "MID",
     "opp": "IPS",
     "home": true,
-    "owned": 48.6,
-    "eo": 77.8,
+    "owned": 48.7,
+    "eo": 77.9,
     "xp": 6.24,
     "p_haul": 0.161,
     "p_blank": 0.061,
     "p_double_digit": 0.161,
     "ceiling": 14,
-    "swing_up": 2.78,
-    "swing_down": -9.7
+    "swing_up": 2.76,
+    "swing_down": -9.72
    },
    {
     "id": 60,
@@ -2673,15 +2673,15 @@
     "pos": "DEF",
     "opp": "COV",
     "home": true,
-    "owned": 11.0,
-    "eo": 17.6,
+    "owned": 11.2,
+    "eo": 17.9,
     "xp": 5.95,
     "p_haul": 0.103,
     "p_blank": 0.048,
     "p_double_digit": 0.103,
     "ceiling": 14,
-    "swing_up": 9.81,
-    "swing_down": -2.09
+    "swing_up": 9.77,
+    "swing_down": -2.13
    },
    {
     "id": 480,
@@ -2707,15 +2707,15 @@
     "pos": "MID",
     "opp": "COV",
     "home": true,
-    "owned": 36.9,
-    "eo": 59.0,
+    "owned": 37.0,
+    "eo": 59.2,
     "xp": 5.84,
     "p_haul": 0.131,
     "p_blank": 0.079,
     "p_double_digit": 0.131,
     "ceiling": 14,
-    "swing_up": 4.78,
-    "swing_down": -6.9
+    "swing_up": 4.77,
+    "swing_down": -6.91
    },
    {
     "id": 346,
@@ -2724,15 +2724,15 @@
     "pos": "FWD",
     "opp": "FUL",
     "home": true,
-    "owned": 26.8,
-    "eo": 42.9,
+    "owned": 26.9,
+    "eo": 43.0,
     "xp": 5.45,
     "p_haul": 0.14,
     "p_blank": 0.033,
     "p_double_digit": 0.14,
     "ceiling": 11,
-    "swing_up": 6.23,
-    "swing_down": -4.67
+    "swing_up": 6.21,
+    "swing_down": -4.69
    }
   ],
   "safest": "Haaland",
@@ -2856,7 +2856,7 @@
   "xp_gw1": 60.0,
   "xp_h": 382.05,
   "source": "official FPL API",
-  "fetched_at": "2026-12-16T02:41:33+00:00",
+  "fetched_at": "2026-12-16T17:39:13+00:00",
   "deadline": "2026-12-19T11:00:00Z",
   "orphaned": false,
   "squad_from_gw": 15,
