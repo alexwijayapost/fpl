@@ -579,7 +579,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 36.5,
+   "owned": 36.6,
    "prior": false,
    "benched": false,
    "comp": {
@@ -1789,7 +1789,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.72,
     "xp_h": 27.1,
-    "owned": 10.6,
+    "owned": 10.7,
     "prior": false,
     "benched": false,
     "value": 5.21
@@ -2019,7 +2019,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.76,
     "xp_h": 26.8,
-    "owned": 13.4,
+    "owned": 13.5,
     "prior": false,
     "benched": false,
     "value": 4.95
@@ -2177,7 +2177,7 @@
     "p_start": 0.97,
     "xp_gw1": 5.08,
     "xp_h": 30.7,
-    "owned": 36.5,
+    "owned": 36.6,
     "prior": false,
     "benched": false,
     "value": 3.79
@@ -2347,7 +2347,7 @@
     "p_start": 0.85,
     "xp_gw1": 4.83,
     "xp_h": 29.5,
-    "owned": 26.3,
+    "owned": 26.2,
     "prior": false,
     "benched": false,
     "value": 3.17
@@ -2856,7 +2856,7 @@
   "xp_gw1": 60.0,
   "xp_h": 382.05,
   "source": "official FPL API",
-  "fetched_at": "2026-12-17T13:52:10+00:00",
+  "fetched_at": "2026-12-17T15:28:00+00:00",
   "deadline": "2026-12-19T11:00:00Z",
   "orphaned": false,
   "squad_from_gw": 15,
