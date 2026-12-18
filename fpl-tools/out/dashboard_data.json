@@ -75,7 +75,7 @@
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 18.1,
+   "owned": 18.0,
    "prior": false,
    "benched": false,
    "comp": {
@@ -264,7 +264,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 32.1,
+   "owned": 32.2,
    "prior": false,
    "benched": false,
    "comp": {
@@ -390,7 +390,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 53.7,
+   "owned": 53.8,
    "prior": false,
    "benched": false,
    "comp": {
@@ -453,7 +453,7 @@
    "start": true,
    "captain": false,
    "vice": true,
-   "owned": 49.0,
+   "owned": 49.1,
    "prior": false,
    "benched": false,
    "comp": {
@@ -705,7 +705,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 23.7,
+   "owned": 23.6,
    "prior": false,
    "benched": false,
    "comp": {
@@ -831,7 +831,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 14.4,
+   "owned": 14.5,
    "prior": false,
    "benched": false,
    "comp": {
@@ -1777,7 +1777,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.47,
     "xp_h": 28.5,
-    "owned": 14.4,
+    "owned": 14.5,
     "prior": false,
     "benched": false,
     "value": 6.05
@@ -1885,7 +1885,7 @@
     "p_start": 0.97,
     "xp_gw1": 3.34,
     "xp_h": 20.8,
-    "owned": 3.9,
+    "owned": 3.8,
     "prior": false,
     "benched": false,
     "value": 4.62
@@ -1971,7 +1971,7 @@
     "p_start": 0.95,
     "xp_gw1": 5.53,
     "xp_h": 29.9,
-    "owned": 12.0,
+    "owned": 12.1,
     "prior": false,
     "benched": false,
     "value": 5.07
@@ -1983,7 +1983,7 @@
     "p_start": 0.94,
     "xp_gw1": 5.7,
     "xp_h": 29.5,
-    "owned": 53.7,
+    "owned": 53.8,
     "prior": false,
     "benched": false,
     "value": 5.18
@@ -1995,7 +1995,7 @@
     "p_start": 0.97,
     "xp_gw1": 5.4,
     "xp_h": 29.4,
-    "owned": 14.1,
+    "owned": 14.2,
     "prior": false,
     "benched": false,
     "value": 5.34
@@ -2019,7 +2019,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.76,
     "xp_h": 26.8,
-    "owned": 13.8,
+    "owned": 13.9,
     "prior": false,
     "benched": false,
     "value": 4.95
@@ -2097,6 +2097,18 @@
     "value": 4.02
    },
    {
+    "name": "Van Hecke",
+    "team": "TOT",
+    "price": 5.3,
+    "p_start": 0.94,
+    "xp_gw1": 3.49,
+    "xp_h": 22.2,
+    "owned": 21.6,
+    "prior": false,
+    "benched": false,
+    "value": 4.19
+   },
+   {
     "name": "Araujo",
     "team": "LIV",
     "price": 5.5,
@@ -2119,18 +2131,6 @@
     "prior": false,
     "benched": false,
     "value": 3.7
-   },
-   {
-    "name": "Tarkowski",
-    "team": "EVE",
-    "price": 6.1,
-    "p_start": 0.83,
-    "xp_gw1": 3.47,
-    "xp_h": 21.7,
-    "owned": 11.1,
-    "prior": false,
-    "benched": false,
-    "value": 3.56
    }
   ],
   "MID": [
@@ -2165,7 +2165,7 @@
     "p_start": 0.94,
     "xp_gw1": 5.89,
     "xp_h": 31.2,
-    "owned": 49.0,
+    "owned": 49.1,
     "prior": false,
     "benched": false,
     "value": 4.95
@@ -2189,7 +2189,7 @@
     "p_start": 0.93,
     "xp_gw1": 5.33,
     "xp_h": 30.6,
-    "owned": 17.5,
+    "owned": 17.7,
     "prior": false,
     "benched": false,
     "value": 4.57
@@ -2201,7 +2201,7 @@
     "p_start": 0.94,
     "xp_gw1": 3.94,
     "xp_h": 29.6,
-    "owned": 20.4,
+    "owned": 20.3,
     "prior": false,
     "benched": false,
     "value": 2.53
@@ -2237,7 +2237,7 @@
     "p_start": 0.94,
     "xp_gw1": 4.31,
     "xp_h": 27.1,
-    "owned": 23.7,
+    "owned": 23.6,
     "prior": false,
     "benched": false,
     "value": 4.17
@@ -2359,7 +2359,7 @@
     "p_start": 0.97,
     "xp_gw1": 5.01,
     "xp_h": 28.7,
-    "owned": 32.1,
+    "owned": 32.2,
     "prior": false,
     "benched": false,
     "value": 4.28
@@ -2419,7 +2419,7 @@
     "p_start": 0.72,
     "xp_gw1": 3.31,
     "xp_h": 18.1,
-    "owned": 5.3,
+    "owned": 5.4,
     "prior": false,
     "benched": false,
     "value": 3.35
@@ -2593,7 +2593,7 @@
    "team": "AVL",
    "price": 5.4,
    "xp_h": 22.8,
-   "owned": 3.7
+   "owned": 3.6
   }
  ],
  "captain": {
@@ -2605,15 +2605,15 @@
     "pos": "DEF",
     "opp": "IPS",
     "home": true,
-    "owned": 53.7,
-    "eo": 85.9,
+    "owned": 53.8,
+    "eo": 86.1,
     "xp": 6.72,
     "p_haul": 0.206,
     "p_blank": 0.063,
     "p_double_digit": 0.206,
     "ceiling": 15,
-    "swing_up": 1.89,
-    "swing_down": -11.55
+    "swing_up": 1.87,
+    "swing_down": -11.57
    },
    {
     "id": 411,
@@ -2656,15 +2656,15 @@
     "pos": "MID",
     "opp": "IPS",
     "home": true,
-    "owned": 49.0,
-    "eo": 78.4,
+    "owned": 49.1,
+    "eo": 78.6,
     "xp": 6.24,
     "p_haul": 0.161,
     "p_blank": 0.061,
     "p_double_digit": 0.161,
     "ceiling": 14,
-    "swing_up": 2.7,
-    "swing_down": -9.78
+    "swing_up": 2.68,
+    "swing_down": -9.8
    },
    {
     "id": 68,
@@ -2707,15 +2707,15 @@
     "pos": "FWD",
     "opp": "COV",
     "home": true,
-    "owned": 32.1,
-    "eo": 51.4,
+    "owned": 32.2,
+    "eo": 51.5,
     "xp": 5.29,
     "p_haul": 0.128,
     "p_blank": 0.03,
     "p_double_digit": 0.128,
     "ceiling": 11,
-    "swing_up": 5.15,
-    "swing_down": -5.43
+    "swing_up": 5.13,
+    "swing_down": -5.45
    },
    {
     "id": 366,
@@ -2856,7 +2856,7 @@
   "xp_gw1": 58.4,
   "xp_h": 377.6,
   "source": "official FPL API",
-  "fetched_at": "2026-12-18T13:28:52+00:00",
+  "fetched_at": "2026-12-18T15:28:12+00:00",
   "deadline": "2026-12-19T11:00:00Z",
   "orphaned": false,
   "squad_from_gw": 15,
