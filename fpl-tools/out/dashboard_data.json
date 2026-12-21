@@ -1,65 +1,65 @@
 {
  "squad": [
   {
-   "id": 4,
-   "name": "Gabriel",
+   "id": 8,
+   "name": "Calafiori",
    "pos": "DEF",
    "team": "ARS",
-   "price": 8.3,
-   "p_start": 0.9250000000000002,
-   "xp_gw1": 4.71,
-   "xp_h": 29.1,
-   "start": true,
+   "price": 5.6,
+   "p_start": 0.7879999999999999,
+   "xp_gw1": 3.47,
+   "xp_h": 21.5,
+   "start": false,
    "captain": false,
    "vice": false,
-   "owned": 30.3,
+   "owned": 39.3,
    "prior": false,
    "benched": false,
    "comp": {
-    "pts_goal": 4.93,
-    "pts_ast": 0.43,
-    "pts_cs": 9.05,
-    "pts_dc": 3.61,
-    "pts_bonus": 2.59,
+    "pts_goal": 3.34,
+    "pts_ast": 1.49,
+    "pts_cs": 7.71,
+    "pts_dc": 0.32,
+    "pts_bonus": 1.24,
     "pts_sv": 0.0,
-    "pts_app": 10.54
+    "pts_app": 8.99
    },
    "gws": [
     {
      "gw": 17,
      "opp": "CRY",
      "home": false,
-     "xp": 4.71
+     "xp": 3.47
     },
     {
      "gw": 18,
      "opp": "FUL",
      "home": false,
-     "xp": 4.56
+     "xp": 3.34
     },
     {
      "gw": 19,
      "opp": "IPS",
      "home": true,
-     "xp": 5.13
+     "xp": 3.85
     },
     {
      "gw": 20,
      "opp": "BRE",
      "home": true,
-     "xp": 4.86
+     "xp": 3.6
     },
     {
      "gw": 21,
      "opp": "HUL",
      "home": false,
-     "xp": 4.75
+     "xp": 3.5
     },
     {
      "gw": 22,
      "opp": "NEW",
      "home": true,
-     "xp": 5.06
+     "xp": 3.78
     }
    ]
   },
@@ -69,60 +69,60 @@
    "pos": "DEF",
    "team": "ARS",
    "price": 4.6,
-   "p_start": 0.693,
-   "xp_gw1": 3.24,
-   "xp_h": 20.1,
+   "p_start": 0.746,
+   "xp_gw1": 3.37,
+   "xp_h": 21.0,
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 17.0,
+   "owned": 16.8,
    "prior": false,
    "benched": false,
    "comp": {
-    "pts_goal": 1.74,
-    "pts_ast": 0.1,
-    "pts_cs": 6.78,
-    "pts_dc": 2.36,
-    "pts_bonus": 2.62,
+    "pts_goal": 1.75,
+    "pts_ast": 0.09,
+    "pts_cs": 7.3,
+    "pts_dc": 2.18,
+    "pts_bonus": 2.58,
     "pts_sv": 0.0,
-    "pts_app": 7.9
+    "pts_app": 8.5
    },
    "gws": [
     {
      "gw": 17,
      "opp": "CRY",
      "home": false,
-     "xp": 3.24
+     "xp": 3.37
     },
     {
      "gw": 18,
      "opp": "FUL",
      "home": false,
-     "xp": 3.21
+     "xp": 3.34
     },
     {
      "gw": 19,
      "opp": "IPS",
      "home": true,
-     "xp": 3.49
+     "xp": 3.64
     },
     {
      "gw": 20,
      "opp": "BRE",
      "home": true,
-     "xp": 3.36
+     "xp": 3.5
     },
     {
      "gw": 21,
      "opp": "HUL",
      "home": false,
-     "xp": 3.34
+     "xp": 3.49
     },
     {
      "gw": 22,
      "opp": "NEW",
      "home": true,
-     "xp": 3.49
+     "xp": 3.64
     }
    ]
   },
@@ -138,7 +138,7 @@
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 8.2,
+   "owned": 8.1,
    "prior": false,
    "benched": false,
    "comp": {
@@ -201,7 +201,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 13.1,
+   "owned": 13.3,
    "prior": false,
    "benched": false,
    "comp": {
@@ -264,7 +264,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 37.3,
+   "owned": 36.5,
    "prior": false,
    "benched": false,
    "comp": {
@@ -321,60 +321,123 @@
    "pos": "GK",
    "team": "BHA",
    "price": 4.9,
-   "p_start": 0.935,
-   "xp_gw1": 3.9,
-   "xp_h": 23.7,
+   "p_start": 0.9700000000000001,
+   "xp_gw1": 4.09,
+   "xp_h": 24.9,
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 28.1,
+   "owned": 28.3,
    "prior": false,
    "benched": false,
    "comp": {
     "pts_goal": 0.0,
     "pts_ast": 0.25,
-    "pts_cs": 6.08,
+    "pts_cs": 6.31,
     "pts_dc": 0.0,
-    "pts_bonus": 4.11,
-    "pts_sv": 5.02,
-    "pts_app": 10.65
+    "pts_bonus": 4.37,
+    "pts_sv": 5.4,
+    "pts_app": 11.06
    },
    "gws": [
     {
      "gw": 17,
      "opp": "FUL",
      "home": false,
-     "xp": 3.9
+     "xp": 4.09
     },
     {
      "gw": 18,
      "opp": "TOT",
      "home": false,
-     "xp": 3.97
+     "xp": 4.16
     },
     {
      "gw": 19,
      "opp": "MUN",
      "home": true,
-     "xp": 4.07
+     "xp": 4.28
     },
     {
      "gw": 20,
      "opp": "BOU",
      "home": true,
-     "xp": 4.07
+     "xp": 4.27
     },
     {
      "gw": 21,
      "opp": "BRE",
      "home": false,
-     "xp": 3.77
+     "xp": 3.96
     },
     {
      "gw": 22,
      "opp": "MCI",
      "home": true,
-     "xp": 3.95
+     "xp": 4.15
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "name": "De Cuyper",
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 5.8,
+   "p_start": 0.94,
+   "xp_gw1": 4.84,
+   "xp_h": 29.9,
+   "start": true,
+   "captain": false,
+   "vice": false,
+   "owned": 54.6,
+   "prior": false,
+   "benched": false,
+   "comp": {
+    "pts_goal": 9.18,
+    "pts_ast": 3.58,
+    "pts_cs": 6.12,
+    "pts_dc": 0.03,
+    "pts_bonus": 4.25,
+    "pts_sv": 0.0,
+    "pts_app": 10.72
+   },
+   "gws": [
+    {
+     "gw": 17,
+     "opp": "FUL",
+     "home": false,
+     "xp": 4.84
+    },
+    {
+     "gw": 18,
+     "opp": "TOT",
+     "home": false,
+     "xp": 4.87
+    },
+    {
+     "gw": 19,
+     "opp": "MUN",
+     "home": true,
+     "xp": 5.52
+    },
+    {
+     "gw": 20,
+     "opp": "BOU",
+     "home": true,
+     "xp": 5.21
+    },
+    {
+     "gw": 21,
+     "opp": "BRE",
+     "home": false,
+     "xp": 4.64
+    },
+    {
+     "gw": 22,
+     "opp": "MCI",
+     "home": true,
+     "xp": 4.86
     }
    ]
   },
@@ -384,60 +447,60 @@
    "pos": "MID",
    "team": "BHA",
    "price": 6.4,
-   "p_start": 0.8889999999999999,
-   "xp_gw1": 4.59,
-   "xp_h": 28.7,
+   "p_start": 0.9419999999999998,
+   "xp_gw1": 4.8,
+   "xp_h": 30.1,
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 49.6,
+   "owned": 49.8,
    "prior": false,
    "benched": false,
    "comp": {
-    "pts_goal": 9.28,
-    "pts_ast": 3.86,
-    "pts_cs": 1.45,
-    "pts_dc": 0.41,
-    "pts_bonus": 5.05,
+    "pts_goal": 9.4,
+    "pts_ast": 4.52,
+    "pts_cs": 1.53,
+    "pts_dc": 0.33,
+    "pts_bonus": 5.02,
     "pts_sv": 0.0,
-    "pts_app": 10.14
+    "pts_app": 10.74
    },
    "gws": [
     {
      "gw": 17,
      "opp": "FUL",
      "home": false,
-     "xp": 4.59
+     "xp": 4.8
     },
     {
      "gw": 18,
      "opp": "TOT",
      "home": false,
-     "xp": 4.53
+     "xp": 4.74
     },
     {
      "gw": 19,
      "opp": "MUN",
      "home": true,
-     "xp": 5.28
+     "xp": 5.53
     },
     {
      "gw": 20,
      "opp": "BOU",
      "home": true,
-     "xp": 4.96
+     "xp": 5.2
     },
     {
      "gw": 21,
      "opp": "BRE",
      "home": false,
-     "xp": 4.58
+     "xp": 4.8
     },
     {
      "gw": 22,
      "opp": "MCI",
      "home": true,
-     "xp": 4.8
+     "xp": 5.02
     }
    ]
   },
@@ -447,9 +510,9 @@
    "pos": "FWD",
    "team": "EVE",
    "price": 5.7,
-   "p_start": 0.888,
-   "xp_gw1": 5.44,
-   "xp_h": 30.7,
+   "p_start": 0.941,
+   "xp_gw1": 5.54,
+   "xp_h": 31.3,
    "start": true,
    "captain": false,
    "vice": true,
@@ -457,50 +520,50 @@
    "prior": false,
    "benched": false,
    "comp": {
-    "pts_goal": 16.08,
-    "pts_ast": 0.62,
+    "pts_goal": 16.14,
+    "pts_ast": 0.61,
     "pts_cs": 0.0,
     "pts_dc": 0.0,
-    "pts_bonus": 3.86,
+    "pts_bonus": 3.81,
     "pts_sv": 0.0,
-    "pts_app": 10.12
+    "pts_app": 10.73
    },
    "gws": [
     {
      "gw": 17,
      "opp": "SUN",
      "home": true,
-     "xp": 5.44
+     "xp": 5.54
     },
     {
      "gw": 18,
      "opp": "MCI",
      "home": true,
-     "xp": 4.97
+     "xp": 5.07
     },
     {
      "gw": 19,
      "opp": "LEE",
      "home": false,
-     "xp": 4.58
+     "xp": 4.68
     },
     {
      "gw": 20,
      "opp": "AVL",
      "home": true,
-     "xp": 5.52
+     "xp": 5.63
     },
     {
      "gw": 21,
      "opp": "COV",
      "home": false,
-     "xp": 4.95
+     "xp": 5.05
     },
     {
      "gw": 22,
      "opp": "BRE",
      "home": true,
-     "xp": 5.22
+     "xp": 5.32
     }
    ]
   },
@@ -509,18 +572,18 @@
    "name": "Calvert-Lewin",
    "pos": "FWD",
    "team": "LEE",
-   "price": 6.4,
+   "price": 6.5,
    "p_start": 0.969,
    "xp_gw1": 5.39,
    "xp_h": 32.2,
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 27.0,
+   "owned": 28.1,
    "prior": false,
    "benched": false,
    "comp": {
-    "pts_goal": 16.19,
+    "pts_goal": 16.2,
     "pts_ast": 0.84,
     "pts_cs": 0.0,
     "pts_dc": 0.0,
@@ -551,7 +614,7 @@
      "gw": 20,
      "opp": "MCI",
      "home": true,
-     "xp": 5.39
+     "xp": 5.4
     },
     {
      "gw": 21,
@@ -579,7 +642,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 37.1,
+   "owned": 37.2,
    "prior": false,
    "benched": false,
    "comp": {
@@ -642,7 +705,7 @@
    "start": true,
    "captain": true,
    "vice": false,
-   "owned": 78.6,
+   "owned": 78.7,
    "prior": false,
    "benched": false,
    "comp": {
@@ -705,13 +768,13 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 23.6,
+   "owned": 24.2,
    "prior": false,
    "benched": false,
    "comp": {
     "pts_goal": 10.13,
     "pts_ast": 1.98,
-    "pts_cs": 1.21,
+    "pts_cs": 1.2,
     "pts_dc": 0.18,
     "pts_bonus": 3.98,
     "pts_sv": 0.0,
@@ -746,7 +809,7 @@
      "gw": 21,
      "opp": "FUL",
      "home": true,
-     "xp": 5.02
+     "xp": 5.01
     },
     {
      "gw": 22,
@@ -768,7 +831,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 7.4,
+   "owned": 7.5,
    "prior": false,
    "benched": false,
    "comp": {
@@ -879,69 +942,6 @@
      "opp": "IPS",
      "home": false,
      "xp": 4.4
-    }
-   ]
-  },
-  {
-   "id": 588,
-   "name": "Khalaili",
-   "pos": "DEF",
-   "team": "CRY",
-   "price": 4.9,
-   "p_start": 0.579,
-   "xp_gw1": 1.98,
-   "xp_h": 12.5,
-   "start": false,
-   "captain": false,
-   "vice": false,
-   "owned": 0.2,
-   "prior": false,
-   "benched": false,
-   "comp": {
-    "pts_goal": 2.43,
-    "pts_ast": 0.99,
-    "pts_cs": 2.52,
-    "pts_dc": 3.56,
-    "pts_bonus": 0.0,
-    "pts_sv": 0.0,
-    "pts_app": 6.6
-   },
-   "gws": [
-    {
-     "gw": 17,
-     "opp": "ARS",
-     "home": true,
-     "xp": 1.98
-    },
-    {
-     "gw": 18,
-     "opp": "BOU",
-     "home": true,
-     "xp": 2.15
-    },
-    {
-     "gw": 19,
-     "opp": "BRE",
-     "home": false,
-     "xp": 1.91
-    },
-    {
-     "gw": 20,
-     "opp": "CHE",
-     "home": true,
-     "xp": 2.22
-    },
-    {
-     "gw": 21,
-     "opp": "LIV",
-     "home": false,
-     "xp": 1.86
-    },
-    {
-     "gw": 22,
-     "opp": "TOT",
-     "home": true,
-     "xp": 2.42
     }
    ]
   }
@@ -1789,7 +1789,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.22,
     "xp_h": 26.4,
-    "owned": 11.1,
+    "owned": 11.2,
     "prior": false,
     "benched": false,
     "value": 5.08
@@ -1798,25 +1798,37 @@
     "name": "Raya",
     "team": "ARS",
     "price": 6.2,
-    "p_start": 0.94,
-    "xp_gw1": 3.87,
-    "xp_h": 24.2,
+    "p_start": 0.97,
+    "xp_gw1": 4.03,
+    "xp_h": 25.2,
     "owned": 42.7,
     "prior": false,
     "benched": false,
-    "value": 3.91
+    "value": 4.07
    },
    {
     "name": "Verbruggen",
     "team": "BHA",
     "price": 4.9,
-    "p_start": 0.94,
-    "xp_gw1": 3.9,
-    "xp_h": 23.7,
-    "owned": 28.1,
+    "p_start": 0.97,
+    "xp_gw1": 4.09,
+    "xp_h": 24.9,
+    "owned": 28.3,
     "prior": false,
     "benched": false,
-    "value": 4.85
+    "value": 5.08
+   },
+   {
+    "name": "Roefs",
+    "team": "SUN",
+    "price": 4.8,
+    "p_start": 0.97,
+    "xp_gw1": 3.51,
+    "xp_h": 22.0,
+    "owned": 2.2,
+    "prior": false,
+    "benched": false,
+    "value": 4.58
    },
    {
     "name": "A.Becker",
@@ -1829,18 +1841,6 @@
     "prior": false,
     "benched": false,
     "value": 3.93
-   },
-   {
-    "name": "Roefs",
-    "team": "SUN",
-    "price": 4.8,
-    "p_start": 0.93,
-    "xp_gw1": 3.39,
-    "xp_h": 21.3,
-    "owned": 2.2,
-    "prior": false,
-    "benched": false,
-    "value": 4.43
    },
    {
     "name": "Leno",
@@ -1870,13 +1870,25 @@
     "name": "Pickford",
     "team": "EVE",
     "price": 5.5,
-    "p_start": 0.94,
-    "xp_gw1": 3.64,
-    "xp_h": 20.6,
+    "p_start": 0.97,
+    "xp_gw1": 3.7,
+    "xp_h": 21.0,
     "owned": 7.7,
     "prior": false,
     "benched": false,
-    "value": 3.75
+    "value": 3.82
+   },
+   {
+    "name": "Lammens",
+    "team": "MUN",
+    "price": 4.7,
+    "p_start": 0.97,
+    "xp_gw1": 3.51,
+    "xp_h": 20.1,
+    "owned": 5.9,
+    "prior": false,
+    "benched": false,
+    "value": 4.27
    },
    {
     "name": "Donnarumma",
@@ -1885,7 +1897,7 @@
     "p_start": 0.97,
     "xp_gw1": 3.16,
     "xp_h": 19.6,
-    "owned": 6.4,
+    "owned": 6.3,
     "prior": false,
     "benched": false,
     "value": 3.63
@@ -1903,16 +1915,16 @@
     "value": 4.45
    },
    {
-    "name": "Lammens",
-    "team": "MUN",
-    "price": 4.7,
-    "p_start": 0.92,
-    "xp_gw1": 3.33,
+    "name": "Sels",
+    "team": "NFO",
+    "price": 4.9,
+    "p_start": 0.96,
+    "xp_gw1": 2.87,
     "xp_h": 19.0,
-    "owned": 6.0,
+    "owned": 1.2,
     "prior": false,
     "benched": false,
-    "value": 4.04
+    "value": 3.87
    },
    {
     "name": "Kinsky",
@@ -1921,7 +1933,7 @@
     "p_start": 0.89,
     "xp_gw1": 3.25,
     "xp_h": 18.8,
-    "owned": 16.7,
+    "owned": 16.6,
     "prior": false,
     "benched": false,
     "value": 4.18
@@ -1937,18 +1949,6 @@
     "prior": false,
     "benched": false,
     "value": 3.6
-   },
-   {
-    "name": "Petrovi\u0107",
-    "team": "BOU",
-    "price": 4.5,
-    "p_start": 0.97,
-    "xp_gw1": 3.08,
-    "xp_h": 18.2,
-    "owned": 3.9,
-    "prior": false,
-    "benched": false,
-    "value": 4.05
    }
   ],
   "DEF": [
@@ -1959,22 +1959,34 @@
     "p_start": 0.97,
     "xp_gw1": 4.99,
     "xp_h": 30.6,
-    "owned": 7.4,
+    "owned": 7.5,
     "prior": false,
     "benched": false,
     "value": 5.78
    },
    {
+    "name": "De Cuyper",
+    "team": "BHA",
+    "price": 5.8,
+    "p_start": 0.94,
+    "xp_gw1": 4.84,
+    "xp_h": 29.9,
+    "owned": 54.6,
+    "prior": false,
+    "benched": false,
+    "value": 5.16
+   },
+   {
     "name": "Gabriel",
     "team": "ARS",
     "price": 8.3,
-    "p_start": 0.93,
-    "xp_gw1": 4.71,
-    "xp_h": 29.1,
-    "owned": 30.3,
+    "p_start": 0.97,
+    "xp_gw1": 4.81,
+    "xp_h": 29.7,
+    "owned": 30.5,
     "prior": false,
     "benched": false,
-    "value": 3.5
+    "value": 3.58
    },
    {
     "name": "Hill",
@@ -1983,7 +1995,7 @@
     "p_start": 0.95,
     "xp_gw1": 4.76,
     "xp_h": 28.5,
-    "owned": 13.1,
+    "owned": 13.3,
     "prior": false,
     "benched": false,
     "value": 4.84
@@ -1992,25 +2004,13 @@
     "name": "Vuskovic",
     "team": "BHA",
     "price": 5.6,
-    "p_start": 0.94,
-    "xp_gw1": 4.57,
-    "xp_h": 27.7,
-    "owned": 14.6,
+    "p_start": 0.97,
+    "xp_gw1": 4.59,
+    "xp_h": 27.8,
+    "owned": 14.7,
     "prior": false,
     "benched": false,
-    "value": 4.94
-   },
-   {
-    "name": "De Cuyper",
-    "team": "BHA",
-    "price": 5.8,
-    "p_start": 0.89,
-    "xp_gw1": 4.36,
-    "xp_h": 26.9,
-    "owned": 54.2,
-    "prior": false,
-    "benched": false,
-    "value": 4.64
+    "value": 4.96
    },
    {
     "name": "Muharemovi\u0107",
@@ -2019,10 +2019,22 @@
     "p_start": 0.97,
     "xp_gw1": 4.14,
     "xp_h": 25.9,
-    "owned": 14.6,
+    "owned": 15.0,
     "prior": false,
     "benched": false,
     "value": 4.79
+   },
+   {
+    "name": "Mukiele",
+    "team": "SUN",
+    "price": 5.3,
+    "p_start": 0.88,
+    "xp_gw1": 3.84,
+    "xp_h": 24.3,
+    "owned": 1.6,
+    "prior": false,
+    "benched": false,
+    "value": 4.58
    },
    {
     "name": "Jacquet",
@@ -2031,34 +2043,46 @@
     "p_start": 0.97,
     "xp_gw1": 4.04,
     "xp_h": 24.2,
-    "owned": 8.3,
+    "owned": 8.4,
     "prior": false,
     "benched": false,
     "value": 4.56
+   },
+   {
+    "name": "Branthwaite",
+    "team": "EVE",
+    "price": 5.5,
+    "p_start": 0.86,
+    "xp_gw1": 4.3,
+    "xp_h": 24.0,
+    "owned": 2.3,
+    "prior": false,
+    "benched": false,
+    "value": 4.36
    },
    {
     "name": "Bogle",
     "team": "LEE",
     "price": 4.9,
     "p_start": 0.92,
-    "xp_gw1": 3.8,
+    "xp_gw1": 3.81,
     "xp_h": 23.7,
-    "owned": 12.2,
+    "owned": 12.3,
     "prior": false,
     "benched": false,
     "value": 4.85
    },
    {
-    "name": "Mukiele",
-    "team": "SUN",
-    "price": 5.3,
-    "p_start": 0.82,
-    "xp_gw1": 3.64,
+    "name": "Murillo",
+    "team": "NFO",
+    "price": 5.5,
+    "p_start": 0.91,
+    "xp_gw1": 3.5,
     "xp_h": 23.0,
-    "owned": 1.6,
+    "owned": 1.7,
     "prior": false,
     "benched": false,
-    "value": 4.33
+    "value": 4.19
    },
    {
     "name": "Van Hecke",
@@ -2067,22 +2091,10 @@
     "p_start": 0.94,
     "xp_gw1": 3.95,
     "xp_h": 23.0,
-    "owned": 20.5,
+    "owned": 20.4,
     "prior": false,
     "benched": false,
     "value": 4.41
-   },
-   {
-    "name": "Branthwaite",
-    "team": "EVE",
-    "price": 5.5,
-    "p_start": 0.81,
-    "xp_gw1": 4.09,
-    "xp_h": 22.8,
-    "owned": 2.3,
-    "prior": false,
-    "benched": false,
-    "value": 4.15
    },
    {
     "name": "Hall",
@@ -2091,7 +2103,7 @@
     "p_start": 0.96,
     "xp_gw1": 3.67,
     "xp_h": 22.6,
-    "owned": 17.6,
+    "owned": 17.7,
     "prior": false,
     "benched": false,
     "value": 4.35
@@ -2109,31 +2121,31 @@
     "value": 5.67
    },
    {
-    "name": "Justin",
-    "team": "LEE",
-    "price": 4.6,
-    "p_start": 0.94,
-    "xp_gw1": 3.44,
-    "xp_h": 21.6,
-    "owned": 3.1,
+    "name": "Tarkowski",
+    "team": "EVE",
+    "price": 6.1,
+    "p_start": 0.84,
+    "xp_gw1": 3.93,
+    "xp_h": 22.1,
+    "owned": 11.0,
     "prior": false,
     "benched": false,
-    "value": 4.7
-   },
-   {
-    "name": "Calafiori",
-    "team": "ARS",
-    "price": 5.6,
-    "p_start": 0.79,
-    "xp_gw1": 3.47,
-    "xp_h": 21.5,
-    "owned": 40.2,
-    "prior": false,
-    "benched": false,
-    "value": 3.85
+    "value": 3.61
    }
   ],
   "MID": [
+   {
+    "name": "B.Fernandes",
+    "team": "MUN",
+    "price": 11.7,
+    "p_start": 0.94,
+    "xp_gw1": 5.65,
+    "xp_h": 33.8,
+    "owned": 19.9,
+    "prior": false,
+    "benched": false,
+    "value": 2.89
+   },
    {
     "name": "Tavernier",
     "team": "BOU",
@@ -2141,10 +2153,22 @@
     "p_start": 0.93,
     "xp_gw1": 4.87,
     "xp_h": 31.4,
-    "owned": 37.3,
+    "owned": 36.5,
     "prior": false,
     "benched": false,
     "value": 4.55
+   },
+   {
+    "name": "Gibbs-White",
+    "team": "NFO",
+    "price": 8.0,
+    "p_start": 0.94,
+    "xp_gw1": 5.1,
+    "xp_h": 31.1,
+    "owned": 15.4,
+    "prior": false,
+    "benched": false,
+    "value": 3.88
    },
    {
     "name": "Wirtz",
@@ -2153,58 +2177,46 @@
     "p_start": 0.97,
     "xp_gw1": 4.75,
     "xp_h": 30.4,
-    "owned": 37.1,
+    "owned": 37.2,
     "prior": false,
     "benched": false,
     "value": 3.76
    },
    {
-    "name": "Gibbs-White",
-    "team": "NFO",
-    "price": 8.0,
-    "p_start": 0.89,
-    "xp_gw1": 4.93,
-    "xp_h": 30.0,
-    "owned": 15.7,
+    "name": "Gro\u00df",
+    "team": "BHA",
+    "price": 6.4,
+    "p_start": 0.94,
+    "xp_gw1": 4.8,
+    "xp_h": 30.1,
+    "owned": 49.8,
     "prior": false,
     "benched": false,
-    "value": 3.75
-   },
-   {
-    "name": "B.Fernandes",
-    "team": "MUN",
-    "price": 11.7,
-    "p_start": 0.89,
-    "xp_gw1": 4.86,
-    "xp_h": 29.1,
-    "owned": 19.7,
-    "prior": false,
-    "benched": false,
-    "value": 2.49
+    "value": 4.7
    },
    {
     "name": "\u00d8degaard",
     "team": "ARS",
-    "price": 6.7,
-    "p_start": 0.88,
-    "xp_gw1": 4.87,
-    "xp_h": 29.0,
-    "owned": 19.5,
+    "price": 6.8,
+    "p_start": 0.93,
+    "xp_gw1": 5.0,
+    "xp_h": 29.7,
+    "owned": 19.7,
     "prior": false,
     "benched": false,
-    "value": 4.33
+    "value": 4.37
    },
    {
-    "name": "Gro\u00df",
-    "team": "BHA",
-    "price": 6.4,
-    "p_start": 0.89,
-    "xp_gw1": 4.59,
-    "xp_h": 28.7,
-    "owned": 49.6,
+    "name": "Mbeumo",
+    "team": "MUN",
+    "price": 7.5,
+    "p_start": 0.87,
+    "xp_gw1": 4.69,
+    "xp_h": 28.1,
+    "owned": 11.4,
     "prior": false,
     "benched": false,
-    "value": 4.49
+    "value": 3.74
    },
    {
     "name": "Barnes",
@@ -2213,22 +2225,34 @@
     "p_start": 0.94,
     "xp_gw1": 4.75,
     "xp_h": 27.9,
-    "owned": 23.6,
+    "owned": 24.2,
     "prior": false,
     "benched": false,
     "value": 4.29
    },
    {
-    "name": "Mbeumo",
-    "team": "MUN",
-    "price": 7.6,
-    "p_start": 0.82,
-    "xp_gw1": 4.48,
-    "xp_h": 26.8,
-    "owned": 11.6,
+    "name": "Dewsbury-Hall",
+    "team": "EVE",
+    "price": 6.7,
+    "p_start": 0.97,
+    "xp_gw1": 4.62,
+    "xp_h": 26.5,
+    "owned": 6.8,
     "prior": false,
     "benched": false,
-    "value": 3.53
+    "value": 3.95
+   },
+   {
+    "name": "Gomez",
+    "team": "BHA",
+    "price": 5.0,
+    "p_start": 0.93,
+    "xp_gw1": 4.2,
+    "xp_h": 26.0,
+    "owned": 5.3,
+    "prior": false,
+    "benched": false,
+    "value": 5.2
    },
    {
     "name": "Lewis-Potter",
@@ -2237,7 +2261,7 @@
     "p_start": 0.94,
     "xp_gw1": 4.44,
     "xp_h": 25.9,
-    "owned": 4.1,
+    "owned": 4.2,
     "prior": false,
     "benched": false,
     "value": 4.54
@@ -2249,22 +2273,10 @@
     "p_start": 0.94,
     "xp_gw1": 4.16,
     "xp_h": 25.7,
-    "owned": 42.1,
+    "owned": 42.2,
     "prior": false,
     "benched": false,
     "value": 3.21
-   },
-   {
-    "name": "Dewsbury-Hall",
-    "team": "EVE",
-    "price": 6.7,
-    "p_start": 0.92,
-    "xp_gw1": 4.48,
-    "xp_h": 25.6,
-    "owned": 6.9,
-    "prior": false,
-    "benched": false,
-    "value": 3.83
    },
    {
     "name": "Szoboszlai",
@@ -2273,7 +2285,7 @@
     "p_start": 0.83,
     "xp_gw1": 3.91,
     "xp_h": 25.2,
-    "owned": 17.1,
+    "owned": 16.9,
     "prior": false,
     "benched": false,
     "value": 3.65
@@ -2285,7 +2297,7 @@
     "p_start": 0.91,
     "xp_gw1": 4.33,
     "xp_h": 25.1,
-    "owned": 4.4,
+    "owned": 4.3,
     "prior": false,
     "benched": false,
     "value": 4.93
@@ -2301,18 +2313,6 @@
     "prior": false,
     "benched": false,
     "value": 4.13
-   },
-   {
-    "name": "O.Dango",
-    "team": "BRE",
-    "price": 6.3,
-    "p_start": 0.75,
-    "xp_gw1": 3.96,
-    "xp_h": 23.1,
-    "owned": 3.1,
-    "prior": false,
-    "benched": false,
-    "value": 3.66
    }
   ],
   "FWD": [
@@ -2323,7 +2323,7 @@
     "p_start": 0.97,
     "xp_gw1": 6.52,
     "xp_h": 38.5,
-    "owned": 78.6,
+    "owned": 78.7,
     "prior": false,
     "benched": false,
     "value": 2.42
@@ -2331,26 +2331,26 @@
    {
     "name": "Calvert-Lewin",
     "team": "LEE",
-    "price": 6.4,
+    "price": 6.5,
     "p_start": 0.97,
     "xp_gw1": 5.39,
     "xp_h": 32.2,
-    "owned": 27.0,
+    "owned": 28.1,
     "prior": false,
     "benched": false,
-    "value": 5.03
+    "value": 4.96
    },
    {
     "name": "Barry",
     "team": "EVE",
     "price": 5.7,
-    "p_start": 0.89,
-    "xp_gw1": 5.44,
-    "xp_h": 30.7,
+    "p_start": 0.94,
+    "xp_gw1": 5.54,
+    "xp_h": 31.3,
     "owned": 11.4,
     "prior": false,
     "benched": false,
-    "value": 5.38
+    "value": 5.49
    },
    {
     "name": "Isak",
@@ -2359,7 +2359,7 @@
     "p_start": 0.86,
     "xp_gw1": 4.5,
     "xp_h": 29.3,
-    "owned": 24.3,
+    "owned": 23.7,
     "prior": false,
     "benched": false,
     "value": 3.18
@@ -2371,7 +2371,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.22,
     "xp_h": 27.3,
-    "owned": 32.6,
+    "owned": 31.7,
     "prior": false,
     "benched": false,
     "value": 4.02
@@ -2383,7 +2383,7 @@
     "p_start": 0.87,
     "xp_gw1": 4.51,
     "xp_h": 26.6,
-    "owned": 31.2,
+    "owned": 31.3,
     "prior": false,
     "benched": false,
     "value": 3.74
@@ -2395,10 +2395,22 @@
     "p_start": 0.83,
     "xp_gw1": 4.13,
     "xp_h": 23.5,
-    "owned": 8.1,
+    "owned": 8.5,
     "prior": false,
     "benched": false,
     "value": 3.01
+   },
+   {
+    "name": "Havertz",
+    "team": "ARS",
+    "price": 7.4,
+    "p_start": 0.8,
+    "xp_gw1": 3.55,
+    "xp_h": 21.0,
+    "owned": 6.5,
+    "prior": false,
+    "benched": false,
+    "value": 2.84
    },
    {
     "name": "Emersonn",
@@ -2413,16 +2425,16 @@
     "value": 3.67
    },
    {
-    "name": "Havertz",
-    "team": "ARS",
-    "price": 7.4,
-    "p_start": 0.75,
-    "xp_gw1": 3.2,
-    "xp_h": 18.9,
-    "owned": 6.3,
+    "name": "Kostoulas",
+    "team": "BHA",
+    "price": 5.4,
+    "p_start": 0.73,
+    "xp_gw1": 2.88,
+    "xp_h": 17.9,
+    "owned": 5.4,
     "prior": false,
     "benched": false,
-    "value": 2.56
+    "value": 3.32
    },
    {
     "name": "Rodr\u00edguez",
@@ -2437,16 +2449,16 @@
     "value": 2.93
    },
    {
-    "name": "Kostoulas",
-    "team": "BHA",
-    "price": 5.4,
-    "p_start": 0.68,
-    "xp_gw1": 2.69,
-    "xp_h": 16.7,
-    "owned": 5.5,
+    "name": "Delap",
+    "team": "NFO",
+    "price": 5.3,
+    "p_start": 0.74,
+    "xp_gw1": 2.8,
+    "xp_h": 16.9,
+    "owned": 1.8,
     "prior": false,
     "benched": false,
-    "value": 3.09
+    "value": 3.18
    },
    {
     "name": "David",
@@ -2454,23 +2466,11 @@
     "price": 5.9,
     "p_start": 0.64,
     "xp_gw1": 2.6,
-    "xp_h": 16.4,
+    "xp_h": 16.3,
     "owned": 0.2,
     "prior": true,
     "benched": true,
     "value": 2.77
-   },
-   {
-    "name": "Mateta",
-    "team": "CRY",
-    "price": 6.4,
-    "p_start": 0.43,
-    "xp_gw1": 2.37,
-    "xp_h": 16.0,
-    "owned": 3.7,
-    "prior": false,
-    "benched": false,
-    "value": 2.51
    },
    {
     "name": "Gonzalo",
@@ -2505,7 +2505,23 @@
    "team": "BOU",
    "price": 5.3,
    "xp_h": 30.6,
-   "owned": 7.4
+   "owned": 7.5
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "pos": "MID",
+   "team": "EVE",
+   "price": 6.7,
+   "xp_h": 26.5,
+   "owned": 6.8
+  },
+  {
+   "name": "Gomez",
+   "pos": "MID",
+   "team": "BHA",
+   "price": 5.0,
+   "xp_h": 26.0,
+   "owned": 5.3
   },
   {
    "name": "Lewis-Potter",
@@ -2513,15 +2529,7 @@
    "team": "BRE",
    "price": 5.7,
    "xp_h": 25.9,
-   "owned": 4.1
-  },
-  {
-   "name": "Dewsbury-Hall",
-   "pos": "MID",
-   "team": "EVE",
-   "price": 6.7,
-   "xp_h": 25.6,
-   "owned": 6.9
+   "owned": 4.2
   },
   {
    "name": "Rudoni",
@@ -2529,7 +2537,23 @@
    "team": "COV",
    "price": 5.1,
    "xp_h": 25.1,
-   "owned": 4.4
+   "owned": 4.3
+  },
+  {
+   "name": "Mukiele",
+   "pos": "DEF",
+   "team": "SUN",
+   "price": 5.3,
+   "xp_h": 24.3,
+   "owned": 1.6
+  },
+  {
+   "name": "Branthwaite",
+   "pos": "DEF",
+   "team": "EVE",
+   "price": 5.5,
+   "xp_h": 24.0,
+   "owned": 2.3
   },
   {
    "name": "Ndiaye",
@@ -2545,7 +2569,15 @@
    "team": "BRE",
    "price": 6.3,
    "xp_h": 23.1,
-   "owned": 3.1
+   "owned": 3.5
+  },
+  {
+   "name": "Murillo",
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 5.5,
+   "xp_h": 23.0,
+   "owned": 1.7
   },
   {
    "name": "Anderson",
@@ -2556,44 +2588,12 @@
    "owned": 3.6
   },
   {
-   "name": "Mukiele",
-   "pos": "DEF",
-   "team": "SUN",
-   "price": 5.3,
-   "xp_h": 23.0,
-   "owned": 1.6
-  },
-  {
-   "name": "Branthwaite",
-   "pos": "DEF",
-   "team": "EVE",
-   "price": 5.5,
-   "xp_h": 22.8,
-   "owned": 2.3
-  },
-  {
-   "name": "Gomez",
+   "name": "Ndoye",
    "pos": "MID",
-   "team": "BHA",
-   "price": 5.0,
-   "xp_h": 22.8,
-   "owned": 4.7
-  },
-  {
-   "name": "Iwobi",
-   "pos": "MID",
-   "team": "FUL",
+   "team": "NFO",
    "price": 5.4,
-   "xp_h": 22.1,
-   "owned": 1.0
-  },
-  {
-   "name": "Thomas",
-   "pos": "DEF",
-   "team": "COV",
-   "price": 3.9,
-   "xp_h": 22.1,
-   "owned": 6.1
+   "xp_h": 22.7,
+   "owned": 0.4
   }
  ],
  "captain": {
@@ -2605,7 +2605,7 @@
     "pos": "FWD",
     "opp": "NEW",
     "home": false,
-    "owned": 78.6,
+    "owned": 78.7,
     "eo": 100.0,
     "xp": 6.25,
     "p_haul": 0.211,
@@ -2622,15 +2622,15 @@
     "pos": "DEF",
     "opp": "TOT",
     "home": false,
-    "owned": 7.4,
-    "eo": 11.8,
+    "owned": 7.5,
+    "eo": 12.0,
     "xp": 6.08,
     "p_haul": 0.16,
     "p_blank": 0.03,
     "p_double_digit": 0.16,
     "ceiling": 14,
-    "swing_up": 10.72,
-    "swing_down": -1.44
+    "swing_up": 10.7,
+    "swing_down": -1.46
    },
    {
     "id": 249,
@@ -2641,13 +2641,30 @@
     "home": true,
     "owned": 11.4,
     "eo": 18.2,
-    "xp": 5.81,
-    "p_haul": 0.197,
-    "p_blank": 0.112,
-    "p_double_digit": 0.197,
+    "xp": 5.96,
+    "p_haul": 0.193,
+    "p_blank": 0.059,
+    "p_double_digit": 0.193,
     "ceiling": 15,
-    "swing_up": 9.5,
-    "swing_down": -2.12
+    "swing_up": 9.75,
+    "swing_down": -2.17
+   },
+   {
+    "id": 115,
+    "name": "De Cuyper",
+    "team": "BHA",
+    "pos": "DEF",
+    "opp": "FUL",
+    "home": false,
+    "owned": 54.6,
+    "eo": 87.4,
+    "xp": 5.82,
+    "p_haul": 0.134,
+    "p_blank": 0.06,
+    "p_double_digit": 0.134,
+    "ceiling": 13,
+    "swing_up": 1.47,
+    "swing_down": -10.17
    },
    {
     "id": 346,
@@ -2656,15 +2673,15 @@
     "pos": "FWD",
     "opp": "AVL",
     "home": false,
-    "owned": 27.0,
-    "eo": 43.2,
+    "owned": 28.1,
+    "eo": 45.0,
     "xp": 5.78,
     "p_haul": 0.168,
     "p_blank": 0.031,
     "p_double_digit": 0.168,
     "ceiling": 15,
-    "swing_up": 6.57,
-    "swing_down": -4.99
+    "swing_up": 6.36,
+    "swing_down": -5.2
    },
    {
     "id": 60,
@@ -2673,15 +2690,32 @@
     "pos": "DEF",
     "opp": "TOT",
     "home": false,
-    "owned": 13.1,
-    "eo": 21.0,
+    "owned": 13.3,
+    "eo": 21.3,
     "xp": 5.41,
     "p_haul": 0.07,
     "p_blank": 0.045,
     "p_double_digit": 0.07,
     "ceiling": 10,
-    "swing_up": 8.55,
-    "swing_down": -2.27
+    "swing_up": 8.52,
+    "swing_down": -2.3
+   },
+   {
+    "id": 124,
+    "name": "Gro\u00df",
+    "team": "BHA",
+    "pos": "MID",
+    "opp": "FUL",
+    "home": false,
+    "owned": 49.8,
+    "eo": 79.7,
+    "xp": 5.21,
+    "p_haul": 0.086,
+    "p_blank": 0.058,
+    "p_double_digit": 0.086,
+    "ceiling": 11,
+    "swing_up": 2.12,
+    "swing_down": -8.3
    },
    {
     "id": 453,
@@ -2690,49 +2724,15 @@
     "pos": "MID",
     "opp": "MCI",
     "home": true,
-    "owned": 23.6,
-    "eo": 37.8,
+    "owned": 24.2,
+    "eo": 38.7,
     "xp": 5.18,
     "p_haul": 0.083,
     "p_blank": 0.055,
     "p_double_digit": 0.083,
     "ceiling": 13,
-    "swing_up": 6.45,
-    "swing_down": -3.91
-   },
-   {
-    "id": 4,
-    "name": "Gabriel",
-    "team": "ARS",
-    "pos": "DEF",
-    "opp": "CRY",
-    "home": false,
-    "owned": 30.3,
-    "eo": 48.5,
-    "xp": 5.1,
-    "p_haul": 0.065,
-    "p_blank": 0.075,
-    "p_double_digit": 0.065,
-    "ceiling": 13,
-    "swing_up": 5.26,
-    "swing_down": -4.94
-   },
-   {
-    "id": 68,
-    "name": "Tavernier",
-    "team": "BOU",
-    "pos": "MID",
-    "opp": "TOT",
-    "home": false,
-    "owned": 37.3,
-    "eo": 59.7,
-    "xp": 4.93,
-    "p_haul": 0.07,
-    "p_blank": 0.074,
-    "p_double_digit": 0.07,
-    "ceiling": 11,
-    "swing_up": 3.98,
-    "swing_down": -5.88
+    "swing_up": 6.35,
+    "swing_down": -4.01
    }
   ],
   "safest": "Haaland",
@@ -2748,10 +2748,10 @@
     "pos": "FWD",
     "opp": "SUN",
     "home": true,
-    "xp": 5.44,
-    "p_start": 0.888,
+    "xp": 5.54,
+    "p_start": 0.941,
     "same_match": false,
-    "insurance": 0.16
+    "insurance": 0.17
    },
    {
     "id": 346,
@@ -2790,73 +2790,73 @@
     "insurance": 0.15
    },
    {
-    "id": 60,
-    "name": "Hill",
-    "team": "BOU",
+    "id": 115,
+    "name": "De Cuyper",
+    "team": "BHA",
     "pos": "DEF",
-    "opp": "TOT",
+    "opp": "FUL",
     "home": false,
-    "xp": 4.76,
-    "p_start": 0.955,
+    "xp": 4.84,
+    "p_start": 0.94,
     "same_match": false,
-    "insurance": 0.14
+    "insurance": 0.15
    }
   ],
   "pick": "Barry",
   "pick_id": 249,
   "p_captain_absent": 0.03,
-  "insurance": 0.16,
+  "insurance": 0.17,
   "note": "Vice-captain: Barry. Your captain is 97% to play, so the armband moves about 3% of the time \u2014 worth roughly 0.2 points a week. It is real but small, so take the most certain starter among your best players rather than chasing a ceiling here."
  },
  "warnings": [],
  "scenarios": [],
  "scenario_note": "",
  "transfer": {
-  "verdict": "Make 3 transfers \u2014 worth +14.4 points over 6 gameweeks after hits.",
+  "verdict": "Make 3 transfers \u2014 worth +15.5 points over 6 gameweeks after hits.",
   "options": [
    {
     "label": "Hold \u2014 no transfer",
-    "raw": 356.86,
-    "net": 356.86,
+    "raw": 358.57,
+    "net": 358.57,
     "best": false
    },
    {
     "label": "1 transfer: Khalaili out",
-    "raw": 363.69,
-    "net": 363.69,
+    "raw": 367.33,
+    "net": 367.33,
     "best": false
    },
    {
-    "label": "2 transfers: Konsa out, Khalaili out",
-    "raw": 367.79,
-    "net": 367.79,
+    "label": "2 transfers: Gu\u00e9hi out, Khalaili out",
+    "raw": 371.4,
+    "net": 371.4,
     "best": false
    },
    {
-    "label": "3 transfers: Calafiori out, Evanilson out, Gu\u00e9hi out",
-    "raw": 375.25,
-    "net": 371.25,
+    "label": "3 transfers: Evanilson out, Gu\u00e9hi out, Khalaili out",
+    "raw": 378.09,
+    "net": 374.09,
     "best": true
    },
    {
     "label": "4 transfers: Manzambi out, Evanilson out, Gu\u00e9hi out, Khalaili out",
-    "raw": 377.04,
-    "net": 369.04,
+    "raw": 381.82,
+    "net": 373.82,
     "best": false
    }
   ],
-  "detail": "Out: Calafiori, Evanilson, Gu\u00e9hi. In: Gabriel, Hill, Barry. Hit cost applied: 4. A gain under about 2 points is inside the model's own error \u2014 when it is that close, holding the transfer is usually worth more than the points, because it keeps you flexible for real team news."
+  "detail": "Out: Evanilson, Gu\u00e9hi, Khalaili. In: Hill, De Cuyper, Barry. Hit cost applied: 4. A gain under about 2 points is inside the model's own error \u2014 when it is that close, holding the transfer is usually worth more than the points, because it keeps you flexible for real team news."
  },
  "meta": {
   "gw": 17,
   "gw_last": 22,
   "horizon": 6,
-  "cost": 100.7,
+  "cost": 99.0,
   "bank": 0.0,
-  "xp_gw1": 55.5,
-  "xp_h": 375.25,
+  "xp_gw1": 56.0,
+  "xp_h": 378.09,
   "source": "official FPL API",
-  "fetched_at": "2026-12-20T12:56:13+00:00",
+  "fetched_at": "2026-12-21T16:23:21+00:00",
   "deadline": "2026-12-26T11:00:00Z",
   "orphaned": false,
   "squad_from_gw": 16,
