@@ -12,7 +12,7 @@
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 38.1,
+   "owned": 38.0,
    "prior": false,
    "benched": false,
    "comp": {
@@ -138,7 +138,7 @@
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 8.6,
+   "owned": 8.7,
    "prior": false,
    "benched": false,
    "comp": {
@@ -264,7 +264,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 34.1,
+   "owned": 34.0,
    "prior": false,
    "benched": false,
    "comp": {
@@ -1983,7 +1983,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.81,
     "xp_h": 29.7,
-    "owned": 30.9,
+    "owned": 31.0,
     "prior": false,
     "benched": false,
     "value": 3.58
@@ -2153,7 +2153,7 @@
     "p_start": 0.93,
     "xp_gw1": 4.87,
     "xp_h": 31.4,
-    "owned": 34.1,
+    "owned": 34.0,
     "prior": false,
     "benched": false,
     "value": 4.61
@@ -2165,7 +2165,7 @@
     "p_start": 0.94,
     "xp_gw1": 5.1,
     "xp_h": 31.1,
-    "owned": 14.9,
+    "owned": 14.8,
     "prior": false,
     "benched": false,
     "value": 3.88
@@ -2297,7 +2297,7 @@
     "p_start": 0.76,
     "xp_gw1": 4.24,
     "xp_h": 24.8,
-    "owned": 8.6,
+    "owned": 8.7,
     "prior": false,
     "benched": false,
     "value": 3.99
@@ -2359,7 +2359,7 @@
     "p_start": 0.86,
     "xp_gw1": 4.5,
     "xp_h": 29.3,
-    "owned": 22.6,
+    "owned": 22.5,
     "prior": false,
     "benched": false,
     "value": 3.18
@@ -2371,7 +2371,7 @@
     "p_start": 0.93,
     "xp_gw1": 4.67,
     "xp_h": 27.5,
-    "owned": 30.2,
+    "owned": 30.1,
     "prior": false,
     "benched": false,
     "value": 3.92
@@ -2383,7 +2383,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.22,
     "xp_h": 27.3,
-    "owned": 29.0,
+    "owned": 28.9,
     "prior": false,
     "benched": false,
     "value": 4.08
@@ -2491,7 +2491,7 @@
     "p_start": 0.45,
     "xp_gw1": 2.31,
     "xp_h": 14.3,
-    "owned": 25.3,
+    "owned": 25.4,
     "prior": false,
     "benched": false,
     "value": 1.91
@@ -2856,7 +2856,7 @@
   "xp_gw1": 56.0,
   "xp_h": 378.15,
   "source": "official FPL API",
-  "fetched_at": "2026-12-24T14:29:31+00:00",
+  "fetched_at": "2026-12-24T15:58:56+00:00",
   "deadline": "2026-12-26T11:00:00Z",
   "orphaned": false,
   "squad_from_gw": 16,
