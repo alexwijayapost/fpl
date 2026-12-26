@@ -1,24 +1,24 @@
 {
- "fetched_at": "2026-12-25T16:03:07+00:00",
+ "fetched_at": "2026-12-26T13:51:07+00:00",
  "source": "official FPL API",
  "events": [
   {
-   "id": 17,
-   "name": "Gameweek 17",
-   "deadline_time": "2026-12-26T11:00:00Z",
+   "id": 18,
+   "name": "Gameweek 18",
+   "deadline_time": "2026-12-29T18:00:00Z",
    "release_time": null,
    "average_entry_score": 0,
    "finished": false,
    "data_checked": false,
    "highest_scoring_entry": null,
-   "deadline_time_epoch": 1798282800,
+   "deadline_time_epoch": 1798567200,
    "deadline_time_game_offset": 0,
    "highest_score": null,
    "is_previous": false,
    "is_current": false,
    "is_next": true,
-   "cup_leagues_created": true,
-   "h2h_ko_matches_created": true,
+   "cup_leagues_created": false,
+   "h2h_ko_matches_created": false,
    "can_enter": true,
    "can_manage": true,
    "released": true,
@@ -29,45 +29,28 @@
     "element_types": [],
     "pick_multiplier": null
    },
-   "chip_plays": [
-    {
-     "chip_name": "bboost",
-     "num_played": 89388
-    },
-    {
-     "chip_name": "freehit",
-     "num_played": 55470
-    },
-    {
-     "chip_name": "wildcard",
-     "num_played": 41119
-    },
-    {
-     "chip_name": "3xc",
-     "num_played": 46584
-    }
-   ],
+   "chip_plays": [],
    "most_selected": null,
    "most_transferred_in": null,
    "top_element": null,
    "top_element_info": null,
-   "transfers_made": 2635655,
+   "transfers_made": 0,
    "most_captained": null,
    "most_vice_captained": null
   }
  ],
- "gw_next": 17,
- "gw_current": 16,
- "deadline": "2026-12-26T11:00:00Z",
- "gw": 17,
+ "gw_next": 18,
+ "gw_current": 17,
+ "deadline": "2026-12-29T18:00:00Z",
+ "gw": 18,
  "horizon": [
-  17,
   18,
   19,
   20,
   21,
-  22
+  22,
+  23
  ],
  "orphaned": false,
- "squad_from_gw": 16
+ "squad_from_gw": 17
 }
