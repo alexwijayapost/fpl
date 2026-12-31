@@ -12,7 +12,7 @@
    "start": false,
    "captain": false,
    "vice": false,
-   "owned": 32.4,
+   "owned": 32.3,
    "prior": false,
    "benched": false,
    "comp": {
@@ -138,7 +138,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 12.2,
+   "owned": 12.0,
    "prior": false,
    "benched": false,
    "comp": {
@@ -453,7 +453,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 32.1,
+   "owned": 32.2,
    "prior": false,
    "benched": false,
    "comp": {
@@ -516,7 +516,7 @@
    "start": true,
    "captain": false,
    "vice": false,
-   "owned": 36.9,
+   "owned": 37.1,
    "prior": false,
    "benched": false,
    "comp": {
@@ -1861,7 +1861,7 @@
     "p_start": 0.97,
     "xp_gw1": 3.36,
     "xp_h": 21.1,
-    "owned": 1.2,
+    "owned": 1.1,
     "prior": false,
     "benched": false,
     "value": 4.22
@@ -2031,7 +2031,7 @@
     "p_start": 0.94,
     "xp_gw1": 3.27,
     "xp_h": 23.9,
-    "owned": 18.9,
+    "owned": 18.8,
     "prior": false,
     "benched": false,
     "value": 4.68
@@ -2079,7 +2079,7 @@
     "p_start": 0.97,
     "xp_gw1": 4.44,
     "xp_h": 23.2,
-    "owned": 10.7,
+    "owned": 10.8,
     "prior": false,
     "benched": false,
     "value": 4.38
@@ -2115,7 +2115,7 @@
     "p_start": 0.86,
     "xp_gw1": 3.36,
     "xp_h": 22.1,
-    "owned": 5.8,
+    "owned": 5.7,
     "prior": false,
     "benched": false,
     "value": 5.67
@@ -2177,7 +2177,7 @@
     "p_start": 0.92,
     "xp_gw1": 5.5,
     "xp_h": 30.5,
-    "owned": 36.9,
+    "owned": 37.1,
     "prior": false,
     "benched": false,
     "value": 3.81
@@ -2201,7 +2201,7 @@
     "p_start": 0.88,
     "xp_gw1": 5.34,
     "xp_h": 29.5,
-    "owned": 24.7,
+    "owned": 24.5,
     "prior": false,
     "benched": false,
     "value": 4.47
@@ -2225,7 +2225,7 @@
     "p_start": 0.84,
     "xp_gw1": 5.08,
     "xp_h": 28.2,
-    "owned": 17.1,
+    "owned": 17.2,
     "prior": false,
     "benched": false,
     "value": 4.08
@@ -2237,7 +2237,7 @@
     "p_start": 0.88,
     "xp_gw1": 3.89,
     "xp_h": 26.5,
-    "owned": 10.4,
+    "owned": 10.3,
     "prior": false,
     "benched": false,
     "value": 3.53
@@ -2335,7 +2335,7 @@
     "p_start": 0.97,
     "xp_gw1": 5.48,
     "xp_h": 31.8,
-    "owned": 32.1,
+    "owned": 32.2,
     "prior": false,
     "benched": false,
     "value": 4.83
@@ -2371,7 +2371,7 @@
     "p_start": 0.94,
     "xp_gw1": 4.49,
     "xp_h": 28.7,
-    "owned": 29.4,
+    "owned": 29.3,
     "prior": false,
     "benched": false,
     "value": 4.1
@@ -2383,7 +2383,7 @@
     "p_start": 0.93,
     "xp_gw1": 4.73,
     "xp_h": 26.2,
-    "owned": 18.3,
+    "owned": 18.1,
     "prior": false,
     "benched": false,
     "value": 4.04
@@ -2395,7 +2395,7 @@
     "p_start": 0.85,
     "xp_gw1": 5.09,
     "xp_h": 25.4,
-    "owned": 13.3,
+    "owned": 13.4,
     "prior": false,
     "benched": false,
     "value": 3.17
@@ -2407,7 +2407,7 @@
     "p_start": 0.82,
     "xp_gw1": 4.09,
     "xp_h": 22.2,
-    "owned": 9.1,
+    "owned": 9.2,
     "prior": false,
     "benched": false,
     "value": 2.92
@@ -2479,7 +2479,7 @@
     "p_start": 0.45,
     "xp_gw1": 2.86,
     "xp_h": 16.4,
-    "owned": 38.3,
+    "owned": 38.4,
     "prior": false,
     "benched": false,
     "value": 2.1
@@ -2690,15 +2690,15 @@
     "pos": "FWD",
     "opp": "EVE",
     "home": true,
-    "owned": 32.1,
-    "eo": 51.4,
+    "owned": 32.2,
+    "eo": 51.5,
     "xp": 5.93,
     "p_haul": 0.181,
     "p_blank": 0.03,
     "p_double_digit": 0.181,
     "ceiling": 15,
-    "swing_up": 5.77,
-    "swing_down": -6.09
+    "swing_up": 5.75,
+    "swing_down": -6.11
    },
    {
     "id": 366,
@@ -2707,15 +2707,15 @@
     "pos": "MID",
     "opp": "COV",
     "home": true,
-    "owned": 36.9,
-    "eo": 59.0,
+    "owned": 37.1,
+    "eo": 59.4,
     "xp": 5.56,
     "p_haul": 0.114,
     "p_blank": 0.076,
     "p_double_digit": 0.114,
     "ceiling": 12,
-    "swing_up": 4.55,
-    "swing_down": -6.57
+    "swing_up": 4.52,
+    "swing_down": -6.6
    },
    {
     "id": 453,
@@ -2856,7 +2856,7 @@
   "xp_gw1": 57.0,
   "xp_h": 371.08,
   "source": "official FPL API",
-  "fetched_at": "2026-12-31T14:57:54+00:00",
+  "fetched_at": "2026-12-31T16:51:06+00:00",
   "deadline": "2027-01-01T18:30:00Z",
   "orphaned": false,
   "squad_from_gw": 18,
